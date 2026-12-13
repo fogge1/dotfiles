@@ -16,10 +16,10 @@ link() {
     ln -sfn "$src" "$dst"
 }
 
-# link zsh conf
+[ -d ~/.oh-my-zsh ] || git clone --depth=1 https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh
+
 link $DOTFILES/zsh/.zshrc ~/.zshrc
 
-# nvim
-link $DOTFILES/nvim ~/.config/nvim 
+link $DOTFILES/nvim ~/.config/nvim
 
 echo "done."
